@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T15:51:26.238Z",
+  "generatedAt": "2026-12-25T15:55:10.290Z",
   "fuel": "GPL",
   "unit": "EUR/L",
   "source": {
@@ -9,8 +9,8 @@
     "datasetPage": "https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti",
     "registryUrl": "https://www.mimit.gov.it/images/exportCSV/anagrafica_impianti_attivi.csv",
     "pricesUrl": "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv",
-    "registryNote": "Estrazione del 2026-12-23",
-    "pricesNote": "Estrazione del 2026-12-23"
+    "registryNote": "Estrazione del 2026-12-24",
+    "pricesNote": "Estrazione del 2026-12-24"
   },
   "selection": {
     "strategy": "balanced-price-distance-freshness",
@@ -54154,7 +54154,7 @@
           "zoneDistanceKm": 1.7,
           "routeDistanceKm": 0.3,
           "progressKm": 118.7,
-          "score": 0.0332
+          "score": 0.0359
         }
       ]
     },
@@ -54183,7 +54183,7 @@
           "zoneDistanceKm": 20.5,
           "routeDistanceKm": 0,
           "progressKm": 605.8,
-          "score": 0.3741
+          "score": 0.3768
         }
       ]
     },
@@ -54201,7 +54201,7 @@
       "fuel": "GPL",
       "price": 0.849,
       "isSelf": false,
-      "communicatedAt": "2026-12-21T20:51:26.000Z",
+      "communicatedAt": "2026-12-24T04:40:09.000Z",
       "matches": [
         {
           "legId": "day-1",
@@ -54212,7 +54212,7 @@
           "zoneDistanceKm": 2.7,
           "routeDistanceKm": 0.3,
           "progressKm": 357.2,
-          "score": 0.3214
+          "score": 0.3899
         },
         {
           "legId": "day-2",
@@ -54223,7 +54223,7 @@
           "zoneDistanceKm": 2.7,
           "routeDistanceKm": 2.6,
           "progressKm": 0.9,
-          "score": 0.3828
+          "score": 0.3913
         }
       ]
     },
@@ -54252,7 +54252,7 @@
           "zoneDistanceKm": 10.2,
           "routeDistanceKm": 10.2,
           "progressKm": 633.5,
-          "score": 0.677
+          "score": 0.6797
         }
       ]
     },
@@ -54281,7 +54281,7 @@
           "zoneDistanceKm": 11.1,
           "routeDistanceKm": 0,
           "progressKm": 616.2,
-          "score": 0.4089
+          "score": 0.4115
         }
       ]
     },
@@ -54299,7 +54299,7 @@
       "fuel": "GPL",
       "price": 0.829,
       "isSelf": false,
-      "communicatedAt": "2026-12-18T17:45:10.000Z",
+      "communicatedAt": "2026-12-23T07:05:58.000Z",
       "matches": [
         {
           "legId": "day-2",
@@ -54310,7 +54310,7 @@
           "zoneDistanceKm": 10.2,
           "routeDistanceKm": 4.9,
           "progressKm": 9.8,
-          "score": 0.3105
+          "score": 0.305
         }
       ]
     },
@@ -54328,7 +54328,7 @@
       "fuel": "GPL",
       "price": 0.799,
       "isSelf": false,
-      "communicatedAt": "2026-12-21T13:03:08.000Z",
+      "communicatedAt": "2026-12-24T06:39:07.000Z",
       "matches": [
         {
           "legId": "day-2",
@@ -54339,7 +54339,7 @@
           "zoneDistanceKm": 32.7,
           "routeDistanceKm": 1.3,
           "progressKm": 358.8,
-          "score": 0.3263
+          "score": 0.3217
         }
       ]
     },
@@ -54368,7 +54368,7 @@
           "zoneDistanceKm": 1.4,
           "routeDistanceKm": 0.6,
           "progressKm": 358.9,
-          "score": 0.3177
+          "score": 0.3924
         },
         {
           "legId": "day-2",
@@ -54379,7 +54379,7 @@
           "zoneDistanceKm": 1.4,
           "routeDistanceKm": 1,
           "progressKm": 0.9,
-          "score": 0.3284
+          "score": 0.343
         }
       ]
     },
@@ -54397,7 +54397,7 @@
       "fuel": "GPL",
       "price": 0.838,
       "isSelf": false,
-      "communicatedAt": "2026-12-23T00:38:53.000Z",
+      "communicatedAt": "2026-12-24T00:34:41.000Z",
       "matches": [
         {
           "legId": "day-1",
@@ -54408,7 +54408,7 @@
           "zoneDistanceKm": 4.9,
           "routeDistanceKm": 2.1,
           "progressKm": 356.8,
-          "score": 0.2754
+          "score": 0.321
         },
         {
           "legId": "day-2",
@@ -54419,7 +54419,7 @@
           "zoneDistanceKm": 4.9,
           "routeDistanceKm": 4.7,
           "progressKm": 0.9,
-          "score": 0.3448
+          "score": 0.3524
         }
       ]
     },
@@ -54448,7 +54448,7 @@
           "zoneDistanceKm": 9,
           "routeDistanceKm": 1.2,
           "progressKm": 129.2,
-          "score": 0.1441
+          "score": 0.1468
         }
       ]
     },
@@ -54477,7 +54477,7 @@
           "zoneDistanceKm": 8.3,
           "routeDistanceKm": 1.4,
           "progressKm": 98.6,
-          "score": 0.099
+          "score": 0.1016
         }
       ]
     },
@@ -54495,7 +54495,7 @@
       "fuel": "GPL",
       "price": 0.819,
       "isSelf": false,
-      "communicatedAt": "2026-12-15T15:19:12.000Z",
+      "communicatedAt": "2026-12-23T14:17:00.000Z",
       "matches": [
         {
           "legId": "day-2",
@@ -54506,7 +54506,36 @@
           "zoneDistanceKm": 24.4,
           "routeDistanceKm": 10.7,
           "progressKm": 299.9,
-          "score": 0.6036
+          "score": 0.5851
+        }
+      ]
+    },
+    {
+      "id": "9774",
+      "name": "SHELL GOLDENGAS",
+      "brand": "Shell",
+      "manager": "BEB S.R.L.",
+      "roadType": "Stradale",
+      "address": "VIA CARDONE SNC 66054",
+      "municipality": "VASTO",
+      "province": "CH",
+      "lat": 42.09783591510486,
+      "lng": 14.701091051101685,
+      "fuel": "GPL",
+      "price": 0.869,
+      "isSelf": false,
+      "communicatedAt": "2026-12-23T06:35:29.000Z",
+      "matches": [
+        {
+          "legId": "day-2",
+          "zoneId": "adriatica",
+          "zoneLabel": "Sosta intermedia · obiettivo 300–320 km",
+          "zonePriority": 1,
+          "zoneRadiusKm": 65,
+          "zoneDistanceKm": 0.9,
+          "routeDistanceKm": 0.3,
+          "progressKm": 322.3,
+          "score": 0.3308
         }
       ]
     },
@@ -54524,7 +54553,7 @@
       "fuel": "GPL",
       "price": 0.819,
       "isSelf": false,
-      "communicatedAt": "2026-12-21T18:25:11.000Z",
+      "communicatedAt": "2026-12-23T18:31:08.000Z",
       "matches": [
         {
           "legId": "day-1",
@@ -54535,7 +54564,7 @@
           "zoneDistanceKm": 10.5,
           "routeDistanceKm": 0.6,
           "progressKm": 97.5,
-          "score": 0.0937
+          "score": 0.091
         }
       ]
     },
@@ -54553,7 +54582,7 @@
       "fuel": "GPL",
       "price": 0.819,
       "isSelf": false,
-      "communicatedAt": "2026-12-18T12:37:33.000Z",
+      "communicatedAt": "2026-12-23T12:08:15.000Z",
       "matches": [
         {
           "legId": "day-1",
@@ -54564,7 +54593,7 @@
           "zoneDistanceKm": 16.8,
           "routeDistanceKm": 10.2,
           "progressKm": 350.8,
-          "score": 0.4004
+          "score": 0.3898
         }
       ]
     },
@@ -54593,7 +54622,7 @@
           "zoneDistanceKm": 8.7,
           "routeDistanceKm": 5.3,
           "progressKm": 615.8,
-          "score": 0.3994
+          "score": 0.402
         }
       ]
     },
@@ -54622,7 +54651,7 @@
           "zoneDistanceKm": 27,
           "routeDistanceKm": 1.7,
           "progressKm": 599.7,
-          "score": 0.4474
+          "score": 0.4501
         }
       ]
     },
@@ -54651,7 +54680,7 @@
           "zoneDistanceKm": 12.7,
           "routeDistanceKm": 4.3,
           "progressKm": 104.2,
-          "score": 0.2376
+          "score": 0.2403
         }
       ]
     },
@@ -54680,7 +54709,7 @@
           "zoneDistanceKm": 6.3,
           "routeDistanceKm": 0.3,
           "progressKm": 330.4,
-          "score": 0.3157
+          "score": 0.3183
         }
       ]
     },
@@ -54698,7 +54727,7 @@
       "fuel": "GPL",
       "price": 0.804,
       "isSelf": false,
-      "communicatedAt": "2026-12-21T06:26:32.000Z",
+      "communicatedAt": "2026-12-23T11:36:32.000Z",
       "matches": [
         {
           "legId": "day-2",
@@ -54709,7 +54738,7 @@
           "zoneDistanceKm": 29.1,
           "routeDistanceKm": 4.6,
           "progressKm": 510.7,
-          "score": 0.2962
+          "score": 0.293
         }
       ]
     },
@@ -54738,7 +54767,7 @@
           "zoneDistanceKm": 22,
           "routeDistanceKm": 4,
           "progressKm": 503.9,
-          "score": 0.2472
+          "score": 0.2499
         }
       ]
     },
@@ -54756,7 +54785,7 @@
       "fuel": "GPL",
       "price": 0.839,
       "isSelf": false,
-      "communicatedAt": "2026-12-22T20:00:05.000Z",
+      "communicatedAt": "2026-12-23T19:30:06.000Z",
       "matches": [
         {
           "legId": "day-2",
@@ -54767,7 +54796,7 @@
           "zoneDistanceKm": 10.8,
           "routeDistanceKm": 2.1,
           "progressKm": 473.9,
-          "score": 0.262
+          "score": 0.2621
         }
       ]
     },
@@ -54796,7 +54825,7 @@
           "zoneDistanceKm": 12.1,
           "routeDistanceKm": 0.6,
           "progressKm": 14.2,
-          "score": 0.2018
+          "score": 0.2084
         }
       ]
     },
@@ -54825,7 +54854,7 @@
           "zoneDistanceKm": 24.8,
           "routeDistanceKm": 0.9,
           "progressKm": 600.8,
-          "score": 0.4164
+          "score": 0.4191
         }
       ]
     },
@@ -54843,7 +54872,7 @@
       "fuel": "GPL",
       "price": 0.819,
       "isSelf": false,
-      "communicatedAt": "2026-12-21T06:18:38.000Z",
+      "communicatedAt": "2026-12-24T06:16:11.000Z",
       "matches": [
         {
           "legId": "day-2",
@@ -54854,7 +54883,7 @@
           "zoneDistanceKm": 9.8,
           "routeDistanceKm": 1.7,
           "progressKm": 624,
-          "score": 0.3082
+          "score": 0.3028
         }
       ]
     },
@@ -54872,7 +54901,7 @@
       "fuel": "GPL",
       "price": 0.849,
       "isSelf": false,
-      "communicatedAt": "2026-12-19T05:46:17.000Z",
+      "communicatedAt": "2026-12-24T05:02:53.000Z",
       "matches": [
         {
           "legId": "day-1",
@@ -54883,7 +54912,7 @@
           "zoneDistanceKm": 8.1,
           "routeDistanceKm": 0.2,
           "progressKm": 103.9,
-          "score": 0.1698
+          "score": 0.1592
         }
       ]
     },
@@ -54912,7 +54941,7 @@
           "zoneDistanceKm": 20.9,
           "routeDistanceKm": 1.8,
           "progressKm": 503.5,
-          "score": 0.104
+          "score": 0.1067
         }
       ]
     },
@@ -54930,7 +54959,7 @@
       "fuel": "GPL",
       "price": 0.829,
       "isSelf": false,
-      "communicatedAt": "2026-12-19T09:20:30.000Z",
+      "communicatedAt": "2026-12-23T16:41:24.000Z",
       "matches": [
         {
           "legId": "day-1",
@@ -54941,7 +54970,7 @@
           "zoneDistanceKm": 12.2,
           "routeDistanceKm": 5.9,
           "progressKm": 351,
-          "score": 0.3487
+          "score": 0.3639
         }
       ]
     },
@@ -54959,7 +54988,7 @@
       "fuel": "GPL",
       "price": 0.829,
       "isSelf": false,
-      "communicatedAt": "2026-12-19T11:10:29.000Z",
+      "communicatedAt": "2026-12-23T15:02:29.000Z",
       "matches": [
         {
           "legId": "day-2",
@@ -54970,36 +54999,7 @@
           "zoneDistanceKm": 28.2,
           "routeDistanceKm": 0.9,
           "progressKm": 354.3,
-          "score": 0.3522
-        }
-      ]
-    },
-    {
-      "id": "30432",
-      "name": "ELLERA - IP 24 ORE",
-      "brand": "Api-Ip",
-      "manager": "AUTOMIGLIORGAS S.R.L.",
-      "roadType": "Stradale",
-      "address": "VIA NILDE IOTTI  06073",
-      "municipality": "CORCIANO",
-      "province": "PG",
-      "lat": 43.1009489928804,
-      "lng": 12.310549384184242,
-      "fuel": "GPL",
-      "price": 0.849,
-      "isSelf": false,
-      "communicatedAt": "2026-12-22T20:43:08.000Z",
-      "matches": [
-        {
-          "legId": "day-1",
-          "zoneId": "perugia",
-          "zoneLabel": "Perugia",
-          "zonePriority": 2,
-          "zoneRadiusKm": 18,
-          "zoneDistanceKm": 6.6,
-          "routeDistanceKm": 0,
-          "progressKm": 352.4,
-          "score": 0.3368
+          "score": 0.3438
         }
       ]
     },
@@ -55028,7 +55028,7 @@
           "zoneDistanceKm": 25.1,
           "routeDistanceKm": 2.9,
           "progressKm": 506.9,
-          "score": 0.2245
+          "score": 0.2271
         }
       ]
     },
@@ -55057,7 +55057,7 @@
           "zoneDistanceKm": 7.9,
           "routeDistanceKm": 2,
           "progressKm": 625.9,
-          "score": 0.0915
+          "score": 0.0942
         }
       ]
     },
@@ -55075,7 +55075,7 @@
       "fuel": "GPL",
       "price": 0.857,
       "isSelf": false,
-      "communicatedAt": "2026-12-22T08:07:24.000Z",
+      "communicatedAt": "2026-12-23T08:06:44.000Z",
       "matches": [
         {
           "legId": "day-2",
@@ -55087,35 +55087,6 @@
           "routeDistanceKm": 1.9,
           "progressKm": 631.7,
           "score": 0.5454
-        }
-      ]
-    },
-    {
-      "id": "35651",
-      "name": "AGIP F.LLI CIPOLLA SRLS",
-      "brand": "Agip Eni",
-      "manager": "F.LLI CIPOLLA SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
-      "roadType": "Stradale",
-      "address": "LOCALITA' BUONANOTTE SNC 66054",
-      "municipality": "VASTO",
-      "province": "CH",
-      "lat": 42.07668569482614,
-      "lng": 14.749616906046867,
-      "fuel": "GPL",
-      "price": 0.845,
-      "isSelf": false,
-      "communicatedAt": "2026-12-21T18:19:12.000Z",
-      "matches": [
-        {
-          "legId": "day-2",
-          "zoneId": "adriatica",
-          "zoneLabel": "Sosta intermedia · obiettivo 300–320 km",
-          "zonePriority": 1,
-          "zoneRadiusKm": 65,
-          "zoneDistanceKm": 4.4,
-          "routeDistanceKm": 2,
-          "progressKm": 328.2,
-          "score": 0.3525
         }
       ]
     },
@@ -55133,7 +55104,7 @@
       "fuel": "GPL",
       "price": 0.798,
       "isSelf": false,
-      "communicatedAt": "2026-12-21T08:24:35.000Z",
+      "communicatedAt": "2026-12-23T14:07:19.000Z",
       "matches": [
         {
           "legId": "day-2",
@@ -55144,7 +55115,7 @@
           "zoneDistanceKm": 3.6,
           "routeDistanceKm": 7.2,
           "progressKm": 485.2,
-          "score": 0.2875
+          "score": 0.2842
         }
       ]
     },
@@ -55173,7 +55144,7 @@
           "zoneDistanceKm": 5,
           "routeDistanceKm": 5,
           "progressKm": 361.2,
-          "score": 0.2665
+          "score": 0.2932
         },
         {
           "legId": "day-2",
@@ -55184,7 +55155,7 @@
           "zoneDistanceKm": 5,
           "routeDistanceKm": 1.7,
           "progressKm": 5,
-          "score": 0.1785
+          "score": 0.1852
         }
       ]
     },
@@ -55213,7 +55184,7 @@
           "zoneDistanceKm": 5,
           "routeDistanceKm": 1.7,
           "progressKm": 5,
-          "score": 0.372
+          "score": 0.3867
         }
       ]
     },
@@ -55229,10 +55200,21 @@
       "lat": 43.04713743071812,
       "lng": 12.408039635248542,
       "fuel": "GPL",
-      "price": 0.839,
+      "price": 0.829,
       "isSelf": false,
-      "communicatedAt": "2026-12-19T20:44:51.000Z",
+      "communicatedAt": "2026-12-24T06:43:25.000Z",
       "matches": [
+        {
+          "legId": "day-1",
+          "zoneId": "perugia",
+          "zoneLabel": "Perugia",
+          "zonePriority": 2,
+          "zoneRadiusKm": 18,
+          "zoneDistanceKm": 7.2,
+          "routeDistanceKm": 6.4,
+          "progressKm": 357.7,
+          "score": 0.3424
+        },
         {
           "legId": "day-2",
           "zoneId": "perugia",
@@ -55242,7 +55224,7 @@
           "zoneDistanceKm": 7.2,
           "routeDistanceKm": 5.2,
           "progressKm": 5,
-          "score": 0.3915
+          "score": 0.2904
         }
       ]
     },
@@ -55260,7 +55242,7 @@
       "fuel": "GPL",
       "price": 0.824,
       "isSelf": false,
-      "communicatedAt": "2026-12-21T06:14:35.000Z",
+      "communicatedAt": "2026-12-23T12:37:17.000Z",
       "matches": [
         {
           "legId": "day-1",
@@ -55271,25 +55253,25 @@
           "zoneDistanceKm": 17,
           "routeDistanceKm": 3.5,
           "progressKm": 91.7,
-          "score": 0.2317
+          "score": 0.2284
         }
       ]
     },
     {
-      "id": "45565",
-      "name": "IP PONTE RIO",
+      "id": "46153",
+      "name": "IP - Viale Centova",
       "brand": "Api-Ip",
-      "manager": "T.M. CARBURANTI S.N.C. DI TODINI ROBERTO E MARINELLI ALESSIO",
+      "manager": "CAR FOOD S.R.L.",
       "roadType": "Stradale",
-      "address": "STRADA DELLA MOLINELLA 19/A 06134",
+      "address": "VIALE CENTOVA 3/5 06128",
       "municipality": "PERUGIA",
       "province": "PG",
-      "lat": 43.128865000123,
-      "lng": 12.422405000123,
+      "lat": 43.101566481494785,
+      "lng": 12.358036637306213,
       "fuel": "GPL",
       "price": 0.849,
       "isSelf": false,
-      "communicatedAt": "2026-12-22T17:52:11.000Z",
+      "communicatedAt": "2026-12-24T06:13:32.000Z",
       "matches": [
         {
           "legId": "day-1",
@@ -55297,10 +55279,21 @@
           "zoneLabel": "Perugia",
           "zonePriority": 2,
           "zoneRadiusKm": 18,
-          "zoneDistanceKm": 3.3,
-          "routeDistanceKm": 3.3,
-          "progressKm": 361.2,
-          "score": 0.4031
+          "zoneDistanceKm": 2.8,
+          "routeDistanceKm": 0.5,
+          "progressKm": 356.4,
+          "score": 0.3957
+        },
+        {
+          "legId": "day-2",
+          "zoneId": "perugia",
+          "zoneLabel": "Perugia · pieno prima di partire",
+          "zonePriority": 0,
+          "zoneRadiusKm": 18,
+          "zoneDistanceKm": 2.8,
+          "routeDistanceKm": 2.8,
+          "progressKm": 0.4,
+          "score": 0.3971
         }
       ]
     },
@@ -55318,7 +55311,7 @@
       "fuel": "GPL",
       "price": 0.849,
       "isSelf": false,
-      "communicatedAt": "2026-12-21T23:44:20.000Z",
+      "communicatedAt": "2026-12-23T11:32:30.000Z",
       "matches": [
         {
           "legId": "day-1",
@@ -55329,7 +55322,7 @@
           "zoneDistanceKm": 3.3,
           "routeDistanceKm": 0.4,
           "progressKm": 356.8,
-          "score": 0.3278
+          "score": 0.3985
         }
       ]
     },
@@ -55358,7 +55351,7 @@
           "zoneDistanceKm": 21.3,
           "routeDistanceKm": 2.9,
           "progressKm": 503.4,
-          "score": 0.2342
+          "score": 0.2369
         }
       ]
     },
@@ -55387,7 +55380,7 @@
           "zoneDistanceKm": 11.7,
           "routeDistanceKm": 11.7,
           "progressKm": 361.2,
-          "score": 0.3982
+          "score": 0.4008
         },
         {
           "legId": "day-2",
@@ -55398,7 +55391,7 @@
           "zoneDistanceKm": 11.7,
           "routeDistanceKm": 0,
           "progressKm": 13.7,
-          "score": 0.0862
+          "score": 0.0888
         }
       ]
     },
@@ -55416,7 +55409,7 @@
       "fuel": "GPL",
       "price": 0.629,
       "isSelf": false,
-      "communicatedAt": "2026-12-20T09:49:55.000Z",
+      "communicatedAt": "2026-12-23T15:40:25.000Z",
       "matches": [
         {
           "legId": "day-2",
@@ -55427,7 +55420,7 @@
           "zoneDistanceKm": 29.2,
           "routeDistanceKm": 1.2,
           "progressKm": 354.6,
-          "score": 0.0972
+          "score": 0.0913
         }
       ]
     },
@@ -55445,7 +55438,7 @@
       "fuel": "GPL",
       "price": 0.869,
       "isSelf": false,
-      "communicatedAt": "2026-12-22T07:08:28.000Z",
+      "communicatedAt": "2026-12-23T10:52:22.000Z",
       "matches": [
         {
           "legId": "day-1",
@@ -55456,7 +55449,7 @@
           "zoneDistanceKm": 4.5,
           "routeDistanceKm": 0.8,
           "progressKm": 116.6,
-          "score": 0.2176
+          "score": 0.2172
         }
       ]
     },
@@ -55474,7 +55467,7 @@
       "fuel": "GPL",
       "price": 0.829,
       "isSelf": false,
-      "communicatedAt": "2026-12-19T09:21:17.000Z",
+      "communicatedAt": "2026-12-23T16:42:15.000Z",
       "matches": [
         {
           "legId": "day-2",
@@ -55485,7 +55478,7 @@
           "zoneDistanceKm": 14,
           "routeDistanceKm": 1,
           "progressKm": 16.1,
-          "score": 0.2301
+          "score": 0.2252
         }
       ]
     },
@@ -55514,7 +55507,7 @@
           "zoneDistanceKm": 5.4,
           "routeDistanceKm": 0.8,
           "progressKm": 328.9,
-          "score": 0.2908
+          "score": 0.2934
         }
       ]
     },
@@ -55532,7 +55525,7 @@
       "fuel": "GPL",
       "price": 0.854,
       "isSelf": false,
-      "communicatedAt": "2026-12-21T05:34:24.000Z",
+      "communicatedAt": "2026-12-23T11:34:19.000Z",
       "matches": [
         {
           "legId": "day-1",
@@ -55543,7 +55536,7 @@
           "zoneDistanceKm": 4.4,
           "routeDistanceKm": 0.6,
           "progressKm": 115.7,
-          "score": 0.1665
+          "score": 0.1631
         }
       ]
     },
@@ -55572,7 +55565,7 @@
           "zoneDistanceKm": 8.1,
           "routeDistanceKm": 1.7,
           "progressKm": 98.5,
-          "score": 0.1032
+          "score": 0.1059
         }
       ]
     },
@@ -55590,7 +55583,7 @@
       "fuel": "GPL",
       "price": 0.839,
       "isSelf": false,
-      "communicatedAt": "2026-12-21T14:14:31.000Z",
+      "communicatedAt": "2026-12-23T10:22:03.000Z",
       "matches": [
         {
           "legId": "day-2",
@@ -55601,7 +55594,7 @@
           "zoneDistanceKm": 5.7,
           "routeDistanceKm": 1.7,
           "progressKm": 330.7,
-          "score": 0.3394
+          "score": 0.3372
         }
       ]
     },
@@ -55619,7 +55612,7 @@
       "fuel": "GPL",
       "price": 0.799,
       "isSelf": false,
-      "communicatedAt": "2026-12-21T12:00:30.000Z",
+      "communicatedAt": "2026-12-23T09:00:03.000Z",
       "matches": [
         {
           "legId": "day-2",
@@ -55630,7 +55623,7 @@
           "zoneDistanceKm": 17.6,
           "routeDistanceKm": 10.7,
           "progressKm": 624,
-          "score": 0.4398
+          "score": 0.4375
         }
       ]
     },
@@ -55659,7 +55652,7 @@
           "zoneDistanceKm": 3,
           "routeDistanceKm": 2.3,
           "progressKm": 324.1,
-          "score": 0.3488
+          "score": 0.3514
         }
       ]
     },
@@ -55688,7 +55681,7 @@
           "zoneDistanceKm": 4.1,
           "routeDistanceKm": 0.1,
           "progressKm": 355,
-          "score": 0.2258
+          "score": 0.2764
         },
         {
           "legId": "day-2",
@@ -55699,7 +55692,7 @@
           "zoneDistanceKm": 4.1,
           "routeDistanceKm": 4.1,
           "progressKm": 0,
-          "score": 0.3324
+          "score": 0.3431
         }
       ]
     },
@@ -55728,7 +55721,7 @@
           "zoneDistanceKm": 21.6,
           "routeDistanceKm": 1.8,
           "progressKm": 504,
-          "score": 0.1121
+          "score": 0.1148
         }
       ]
     },
@@ -55757,7 +55750,7 @@
           "zoneDistanceKm": 44.3,
           "routeDistanceKm": 2.7,
           "progressKm": 527.3,
-          "score": 0.2729
+          "score": 0.2755
         }
       ]
     },
@@ -55786,7 +55779,7 @@
           "zoneDistanceKm": 21.6,
           "routeDistanceKm": 5.6,
           "progressKm": 503.7,
-          "score": 0.2185
+          "score": 0.2212
         }
       ]
     },
@@ -55804,7 +55797,7 @@
       "fuel": "GPL",
       "price": 0.769,
       "isSelf": false,
-      "communicatedAt": "2026-12-22T19:09:45.000Z",
+      "communicatedAt": "2026-12-24T05:52:11.000Z",
       "matches": [
         {
           "legId": "day-2",
@@ -55815,7 +55808,7 @@
           "zoneDistanceKm": 16.3,
           "routeDistanceKm": 5.7,
           "progressKm": 465.4,
-          "score": 0.2071
+          "score": 0.2059
         }
       ]
     },
@@ -55844,7 +55837,7 @@
           "zoneDistanceKm": 8.3,
           "routeDistanceKm": 0.5,
           "progressKm": 105.3,
-          "score": 0.0742
+          "score": 0.0769
         }
       ]
     },
@@ -55873,7 +55866,7 @@
           "zoneDistanceKm": 6.8,
           "routeDistanceKm": 1,
           "progressKm": 112.8,
-          "score": 0.145
+          "score": 0.1477
         }
       ]
     },
@@ -55902,7 +55895,7 @@
           "zoneDistanceKm": 8.7,
           "routeDistanceKm": 0.5,
           "progressKm": 624,
-          "score": 0.2663
+          "score": 0.269
         }
       ]
     },
@@ -55931,7 +55924,7 @@
           "zoneDistanceKm": 10.3,
           "routeDistanceKm": 1,
           "progressKm": 312.9,
-          "score": 0.388
+          "score": 0.3907
         }
       ]
     },
@@ -55960,7 +55953,7 @@
           "zoneDistanceKm": 3.3,
           "routeDistanceKm": 1.5,
           "progressKm": 320,
-          "score": 0.3277
+          "score": 0.3304
         }
       ]
     },
@@ -55989,7 +55982,7 @@
           "zoneDistanceKm": 19.6,
           "routeDistanceKm": 5,
           "progressKm": 501.9,
-          "score": 0.2789
+          "score": 0.2816
         }
       ]
     },
@@ -56018,7 +56011,7 @@
           "zoneDistanceKm": 16.7,
           "routeDistanceKm": 8.4,
           "progressKm": 624,
-          "score": 0.3622
+          "score": 0.3648
         }
       ]
     },
@@ -56047,7 +56040,7 @@
           "zoneDistanceKm": 28.3,
           "routeDistanceKm": 0.4,
           "progressKm": 353.4,
-          "score": 0.3512
+          "score": 0.3539
         }
       ]
     },
@@ -56065,7 +56058,7 @@
       "fuel": "GPL",
       "price": 0.839,
       "isSelf": false,
-      "communicatedAt": "2026-12-21T05:04:44.000Z",
+      "communicatedAt": "2026-12-24T05:04:19.000Z",
       "matches": [
         {
           "legId": "day-1",
@@ -56076,18 +56069,7 @@
           "zoneDistanceKm": 5.9,
           "routeDistanceKm": 0.4,
           "progressKm": 353.1,
-          "score": 0.2512
-        },
-        {
-          "legId": "day-2",
-          "zoneId": "perugia",
-          "zoneLabel": "Perugia · pieno prima di partire",
-          "zonePriority": 0,
-          "zoneRadiusKm": 18,
-          "zoneDistanceKm": 5.9,
-          "routeDistanceKm": 5.9,
-          "progressKm": 0,
-          "score": 0.3979
+          "score": 0.2939
         }
       ]
     }
